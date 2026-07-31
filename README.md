@@ -1,3 +1,3 @@
 # Samay_demo1
 hello samay .
-<br> welcome to GIT</br>
+<br> welcome from GIT</br>
